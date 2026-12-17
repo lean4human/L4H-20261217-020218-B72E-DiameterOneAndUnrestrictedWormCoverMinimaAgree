@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020218-B72E-DiameterOneAndUnrestrictedWormCoverMinimaAgree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "33e21a1742bba0535d373498589a6f2bd3f18fe88c4f148f7ab4864370e765b5",
+      "source": {
+        "revision": "3023ad1b7ffcae535bc0712623532fde63a34bde",
+        "path": "README.md",
+        "sha256": "03965bf363f5d9469a573fa678cab83627daad62dc6326c56b44e0de433aa6f3",
+        "authors": [
+          "Chatchawan Panraksa",
+          "Wacharin Wichiramala"
+        ],
+        "locator": "Section 6.3, Open Problem 6.9, final question on equality of least areas, p. 20.",
+        "prior_credit": "Section 6.3 proves attainment for diameter-one covers and cites Norwood, Poole and Laidacker for attainment without a diameter restriction."
+      },
+      "reading": {
+        "en": {
+          "statement": "For compact convex covers of every unit arc, does the least area at diameter exactly $1$ equal the least area with unrestricted diameter, so that $m_1=m$?",
+          "title": "Equality of the diameter-one and unrestricted minima for Moser’s worm problem",
+          "value": "This tests whether imposing diameter one has any area cost in the reflection-allowed convex cover problem."
+        },
+        "zh": {
+          "statement": "在覆盖所有单位弧的紧凸覆盖集中，直径恰为 $1$ 时的最小面积是否等于不限直径时的最小面积，即 $m_1=m$？",
+          "title": "莫泽蠕虫问题中单位直径与不限直径的最小面积是否相等",
+          "value": "本题检验在允许反射的凸覆盖问题中，要求直径为一是否会增大最小面积。"
+        }
+      }
+    }
+  }
 }
